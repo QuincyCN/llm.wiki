@@ -4,6 +4,10 @@ pip install -r requirements.txt<br>
 国内可以使用清华镜像，执行<br>
 pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple<br>
 
+## 1.使用本地模型<br>
+如果不想启动时下载模型，可以code中列出模型路径，类似<br>
+`text2vec = HuggingFaceEmbeddings(model_name="C:/work/kbot/model/text2vec-base-chinese", model_kwargs={'device': device})`
+
 # 问题解决：
 ## 1.如果遇到<br>
 Failed to build llama-cpp-python<br>
@@ -20,3 +24,4 @@ C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtens
 C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VC\Linux\bin\ConnectionManagerExe<br>
 
 在CMD的conda下执行make，如果没有出错，说明安装配置正确<br>
+
